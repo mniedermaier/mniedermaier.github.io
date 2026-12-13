@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<script>
+  // Old project site mniedermaier.github.io/OTsecNotes/... moved to industrialcyberschool.com/notes/...
+  (function () {
+    var p = location.pathname, m = p.match(/^\/OTsecNotes(?:\/(.*))?$/);
+    if (!m) return;
+    var rest = (m[1] || '').replace(/^OTsecNotes-all-documents\.zip$/, 'ot-security-notes-all.zip');
+    location.replace('https://industrialcyberschool.com/notes/' + rest + location.search + location.hash);
+  })();
+</script>
+</head>
+<body>
+<p>Page not found. OT Security Notes are now at <a href="https://industrialcyberschool.com/notes/">industrialcyberschool.com/notes</a>.</p>
+</body>
+</html>
